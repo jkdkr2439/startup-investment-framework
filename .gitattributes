@@ -1,0 +1,5 @@
+# Preserve exact artifact bytes: source and evidence records carry SHA256 hashes.
+* -text
+*.pdf binary
+*.png binary
+*.ttf binary

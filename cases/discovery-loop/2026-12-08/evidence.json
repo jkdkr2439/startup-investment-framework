@@ -1,0 +1,126 @@
+{
+  "as_of": "2026-12-08",
+  "entity": "Discovery Loop, external AI research company",
+  "local_concept_paper_is_company_evidence": false,
+  "sources": {
+    "D1": {
+      "url": "https://www.discoveryloop.com/",
+      "kind": "primary_company_description",
+      "published": null
+    },
+    "D2": {
+      "url": "https://www.discoveryloop.com/blog/announcing-discovery-loop/",
+      "kind": "primary_company_announcement",
+      "published": "2026-08-05"
+    },
+    "D3": {
+      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "kind": "primary_company_update",
+      "published": "2026-12-02"
+    },
+    "D4": {
+      "url": "https://www.investing.com/news/stock-market-news/exgoogle-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-in-seed-round-5062276",
+      "kind": "Reuters_repeating_company_statement",
+      "published": "2026-12-02"
+    },
+    "D5": {
+      "url": "https://www.channelnewsasia.com/business/ai-startup-discovery-loop-seeks-around-50-billion-valuation-business-insider-reports-6379771",
+      "kind": "Reuters_relay_of_Business_Insider_talks",
+      "published": "2026-09-11"
+    },
+    "D6": {
+      "url": "https://ca.investing.com/news/stock-market-news/former-google-chief-scientist-jeff-dean-raises-12-billion-for-ai-startup--ft-4991211",
+      "kind": "secondary_account_of_FT_not_original_FT_read",
+      "published": "2026-12-02"
+    }
+  },
+  "statements": [
+    {
+      "id": "seed_total",
+      "value": 1200000000,
+      "unit": "USD",
+      "as_of": "2026-12-02",
+      "source": [
+        "D3",
+        "D4"
+      ],
+      "status": "company_reported_closed_funding",
+      "not_equivalent_to": [
+        "cash_remaining",
+        "post_money_valuation",
+        "investor_proceeds"
+      ]
+    },
+    {
+      "id": "team_size",
+      "value": 43,
+      "unit": "people",
+      "as_of": "2026-12-02",
+      "source": [
+        "D3"
+      ],
+      "status": "company_reported"
+    },
+    {
+      "id": "automated_loops",
+      "value": 5000,
+      "comparison": ">",
+      "unit": "loops",
+      "as_of": "2026-12-02",
+      "source": [
+        "D3"
+      ],
+      "status": "self_reported_activity_not_verified_discoveries"
+    },
+    {
+      "id": "productivity_claim",
+      "value": 10,
+      "comparison": ">=",
+      "unit": "relative_multiplier",
+      "as_of": "2026-12-02",
+      "source": [
+        "D3"
+      ],
+      "status": "self_reported_method_and_baseline_not_supplied"
+    },
+    {
+      "id": "historic_valuation_talks",
+      "values": [
+        10000000000,
+        50000000000
+      ],
+      "unit": "USD",
+      "source": [
+        "D5"
+      ],
+      "status": "reported_talks_not_closed_valuation",
+      "pre_or_post_money": "unknown"
+    },
+    {
+      "id": "later_qualification",
+      "source": [
+        "D6"
+      ],
+      "status": "secondary_report_disputes_50B_no_replacement_value"
+    }
+  ],
+  "unresolved": {
+    "current_confirmed_post_money": null,
+    "current_pre_money": null,
+    "share_price": null,
+    "share_class_rights": null,
+    "paid_customer_count": null,
+    "revenue": null,
+    "gross_margin": null,
+    "compute_spend": null,
+    "cash_remaining": null,
+    "committed_spend": null,
+    "burn_rate": null,
+    "runway": null,
+    "expected_ROI": null,
+    "loss_probability": null,
+    "company_fair_value": null
+  },
+  "model_applicability": "Recurring-customer adapter not established; do not populate it from headlines.",
+  "supported_output": "Evidence gap map and hypothetical reverse-hurdle arithmetic only"
+}

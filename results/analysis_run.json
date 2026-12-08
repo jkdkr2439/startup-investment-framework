@@ -1,0 +1,48 @@
+{
+  "scenarios": 4,
+  "weighted": {
+    "expected_cash_outflows": 250880.0,
+    "expected_cash_receipts": 1492201.8131113623,
+    "expected_cash_net_to_horizon": 1241321.8131113623,
+    "expected_cash_only_npv": 498870.61395451473,
+    "expected_mark_inclusive_npv": 534621.9466127878,
+    "expected_cash_roi_to_horizon": 4.466395002483801,
+    "ratio_of_expected_receipts_to_expected_principal": 6.418072314457472,
+    "probability_cash_not_recovered_by_horizon": 0.44999999999999996,
+    "probability_unrecovered_cash_exceeds_budget": 0.44999999999999996,
+    "terminal_loss_probability_bounds": [
+      0.35,
+      0.44999999999999996
+    ],
+    "probability_unrealized": 0.1,
+    "worst_tail_mean_unrecovered_cash": 273000.0,
+    "tail_mass": 0.05,
+    "interpretation": "Conditional on supplied exhaustive, mutually exclusive scenario probabilities; not calibrated failure rates."
+  },
+  "statuses": [
+    {
+      "id": "weak_demand_no_follow_on",
+      "status": "liquidated_failure",
+      "end_month": 16,
+      "cash_only_npv": -208377.52573146703
+    },
+    {
+      "id": "base_sale",
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 96158.57837291979
+    },
+    {
+      "id": "strong_sale",
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 2821413.6017549364
+    },
+    {
+      "id": "operating_but_no_exit",
+      "status": "unrealized_at_horizon",
+      "end_month": 60,
+      "cash_only_npv": -261354.74820981032
+    }
+  ]
+}

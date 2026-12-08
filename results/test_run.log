@@ -1,0 +1,33 @@
+test_dilution_and_pro_rata (test_model.Arithmetic.test_dilution_and_pro_rata) ... ok
+test_fractional_tail_boundary (test_model.Arithmetic.test_fractional_tail_boundary) ... ok
+test_inverse_questions_are_thresholds_not_estimates (test_model.Arithmetic.test_inverse_questions_are_thresholds_not_estimates) ... ok
+test_irr_unique_and_nonconventional (test_model.Arithmetic.test_irr_unique_and_nonconventional) ... ok
+test_long_horizon_irr_avoids_bracket_overflow (test_model.Arithmetic.test_long_horizon_irr_avoids_bracket_overflow) ... ok
+test_monthly_discount_uses_year_fraction (test_model.Arithmetic.test_monthly_discount_uses_year_fraction) ... ok
+test_preference_conversion_and_participation (test_model.Arithmetic.test_preference_conversion_and_participation) ... ok
+test_waterfall_conserves_across_boundary_states (test_model.Arithmetic.test_waterfall_conserves_across_boundary_states) ... ok
+test_demo_trace_and_probability_reconciliation (test_model.EndToEnd.test_demo_trace_and_probability_reconciliation) ... ok
+test_original_concept_remains_unchanged (test_model.EndToEnd.test_original_concept_remains_unchanged) ... ok
+test_registry_formula_dependencies_resolve (test_model.EndToEnd.test_registry_formula_dependencies_resolve) ... ok
+test_absent_probabilities_yield_no_weighted_risk (test_model.EvidenceAndRisk.test_absent_probabilities_yield_no_weighted_risk) ... ok
+test_duplicates_and_currency_mismatch_rejected (test_model.EvidenceAndRisk.test_duplicates_and_currency_mismatch_rejected) ... ok
+test_evidence_gateway (test_model.EvidenceAndRisk.test_evidence_gateway) ... ok
+test_invalid_weights_rejected_not_normalized (test_model.EvidenceAndRisk.test_invalid_weights_rejected_not_normalized) ... ok
+test_missing_nonfinite_bool_and_unknown_inputs_rejected (test_model.EvidenceAndRisk.test_missing_nonfinite_bool_and_unknown_inputs_rejected) ... ok
+test_permanent_loss_bounds_with_unresolved_state (test_model.EvidenceAndRisk.test_permanent_loss_bounds_with_unresolved_state) ... ok
+test_capacity_prospect_limit_and_missing_cac (test_model.OperatingAndInvestorBoundaries.test_capacity_prospect_limit_and_missing_cac) ... ok
+test_company_cash_conservation (test_model.OperatingAndInvestorBoundaries.test_company_cash_conservation) ... ok
+test_enterprise_value_cash_and_equity_are_separate (test_model.OperatingAndInvestorBoundaries.test_enterprise_value_cash_and_equity_are_separate) ... ok
+test_financing_is_not_revenue (test_model.OperatingAndInvestorBoundaries.test_financing_is_not_revenue) ... ok
+test_higher_cost_cannot_increase_cash_on_fixed_survival_route (test_model.OperatingAndInvestorBoundaries.test_higher_cost_cannot_increase_cash_on_fixed_survival_route) ... ok
+test_insolvency_stops_and_unpaid_costs_precede_equity (test_model.OperatingAndInvestorBoundaries.test_insolvency_stops_and_unpaid_costs_precede_equity) ... ok
+test_investor_trace_reconciles_and_fees_differ_from_principal (test_model.OperatingAndInvestorBoundaries.test_investor_trace_reconciles_and_fees_differ_from_principal) ... ok
+test_no_exit_is_unrealized_not_total_loss (test_model.OperatingAndInvestorBoundaries.test_no_exit_is_unrealized_not_total_loss) ... ok
+test_no_income_no_cost_returns_same_cash_but_time_cost (test_model.OperatingAndInvestorBoundaries.test_no_income_no_cost_returns_same_cash_but_time_cost) ... ok
+test_preferred_later_round_is_rejected (test_model.OperatingAndInvestorBoundaries.test_preferred_later_round_is_rejected) ... ok
+test_unknown_time_value_is_not_zero (test_model.OperatingAndInvestorBoundaries.test_unknown_time_value_is_not_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.016s
+
+OK

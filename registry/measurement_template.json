@@ -1,0 +1,12 @@
+{
+  "value": null,
+  "unit": "fraction/month",
+  "frame": "customer_cohort",
+  "currency": null,
+  "measurement_type": "Q1",
+  "data_state": "D1",
+  "status": "missing",
+  "source": null,
+  "as_of": null,
+  "definition": "Fraction of prior active paid customers leaving during a defined monthly window."
+}

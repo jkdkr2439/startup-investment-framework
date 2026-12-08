@@ -1,0 +1,249 @@
+{
+  "external_parent": "portfolio",
+  "nodes": [
+    {
+      "id": "investment",
+      "parent": "portfolio",
+      "name": "Investor exposure relationship",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Resource commitments and contracts",
+      "output": "Dated receipts, claims, losses and liquidity",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "computational_adapter"
+    },
+    {
+      "id": "investor",
+      "parent": "investment",
+      "name": "Investor resource system",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Cash, hours and obligations",
+      "output": "Contributions and resource depletion",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "computational_adapter"
+    },
+    {
+      "id": "startup",
+      "parent": "investment",
+      "name": "Startup operating system",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Capital, people, product and market conditions",
+      "output": "Customer outcomes and company cash",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "computational_adapter"
+    },
+    {
+      "id": "acquisition",
+      "parent": "startup",
+      "name": "Acquisition system",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Budget, contacts and product offer",
+      "output": "New paid customers",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "computational_adapter"
+    },
+    {
+      "id": "continuity",
+      "parent": "startup",
+      "name": "Customer continuity",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Prior customers and service conditions",
+      "output": "Retained customers",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "computational_adapter"
+    },
+    {
+      "id": "delivery",
+      "parent": "startup",
+      "name": "Delivery system",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Demand and operational capacity",
+      "output": "Billable fulfilled service",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "computational_adapter"
+    },
+    {
+      "id": "liquidity",
+      "parent": "startup",
+      "name": "Company liquidity",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Receipts, costs and financing",
+      "output": "Closing cash and financing gaps",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "computational_adapter"
+    },
+    {
+      "id": "ownership",
+      "parent": "investment",
+      "name": "Ownership transformation",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Existing fraction and issuance terms",
+      "output": "Updated fraction and subscription obligation",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "computational_adapter"
+    },
+    {
+      "id": "exit",
+      "parent": "investment",
+      "name": "Exit and distribution",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Operating asset value, cash and claims",
+      "output": "Investor receipt or unrealized mark",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "computational_adapter"
+    },
+    {
+      "id": "risk",
+      "parent": "investment",
+      "name": "Conditional exposure aggregation",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Scenario paths and probability evidence",
+      "output": "Ranges, conditional statistics and unresolved mass",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "computational_adapter"
+    },
+    {
+      "id": "evidence",
+      "parent": "investment",
+      "name": "Evidence revision process",
+      "frame": "one investor / one startup / monthly / one currency",
+      "input": "Observations, definitions and assumptions",
+      "output": "Versioned bindings and measurement gaps",
+      "goal": "Explain exposure without fabricating unobserved quantities.",
+      "invariants": [
+        "traceability",
+        "typed quantities",
+        "missing is not zero"
+      ],
+      "open": "Empirical validity of supplied mechanism parameters and applicability to the target company.",
+      "status": "explicit_workflow_not_autonomous_learning"
+    }
+  ],
+  "flows": [
+    {
+      "from": "investor",
+      "to": "liquidity",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    },
+    {
+      "from": "liquidity",
+      "to": "acquisition",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    },
+    {
+      "from": "acquisition",
+      "to": "delivery",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    },
+    {
+      "from": "continuity",
+      "to": "delivery",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    },
+    {
+      "from": "delivery",
+      "to": "liquidity",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    },
+    {
+      "from": "liquidity",
+      "to": "exit",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    },
+    {
+      "from": "investor",
+      "to": "ownership",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    },
+    {
+      "from": "ownership",
+      "to": "exit",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    },
+    {
+      "from": "exit",
+      "to": "risk",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    },
+    {
+      "from": "risk",
+      "to": "evidence",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    },
+    {
+      "from": "evidence",
+      "to": "investor",
+      "type": "OUTPUT_TO_INPUT",
+      "time": "same month or explicitly next revision; see SYSTEM_MAP.md"
+    }
+  ]
+}

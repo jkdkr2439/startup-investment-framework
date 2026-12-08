@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-08",
+  "paper_version": "3.0",
+  "audit_task": "completed with explicit unresolved broader requirements",
+  "tests": {
+    "passed": 35,
+    "financial": 28,
+    "bridge_and_integration": 7,
+    "log": "audit/test_run_v3.log"
+  },
+  "full_general_implementation_complete": false,
+  "empirical_validation": false,
+  "publication_scan": "No local path or obvious credential-pattern matches in scoped artifacts.",
+  "files": {
+    "paper/paper.md": "96f51a978f6ecf5e0d05c46649fce519ddfb0bfe7565d08b95f20c978a9792fc",
+    "output/pdf/startup-investment-framework.pdf": "a58cd46787b2dd7d0ca8ba7286a52e034aa840185862c53a1e86a7f73481cbca",
+    "audit/SOURCE_INVENTORY.json": "dd68ed792e46213e10c461cf7d6958c411d568855c5f2ef8b69bca23e30afd36",
+    "audit/OPERATIONAL_SPEC.md": "f9effd035497adc6dc1c218ffe59939da20a537b6989837802eda8073c3ad6c7",
+    "audit/COMPLETENESS_REVIEW.md": "d74544e2907c9eb120a81aef425deb1c855912f85d53c2a847bbf4fc32b1d109",
+    "src/teaching_chain.py": "ebb6b005a4ad7fccd22d48d4313f243a98da625aed69c7899fdb892675469da8",
+    "cases/teaching-chain/results.json": "393c2cd582b3b852defc0a0a44ee4a93643989f1ad438356730ab4fc096301f3",
+    "tests/test_teaching_chain.py": "ad514763c6f47baed26573bc49fce88d48a6293ef71bd46371e8e1ec6f178cba",
+    "paper/verification.json": "9ecceb1dda29dd63ffae4788bceecace1a8c8aa0c085901fe0e8a4a71f2efee9"
+  }
+}

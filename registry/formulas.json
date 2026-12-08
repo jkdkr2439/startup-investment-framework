@@ -1,0 +1,104 @@
+[
+  {
+    "id": "F01",
+    "name": "contact_acquisition",
+    "input_leaf_ids": [
+      "operating.acquisition_spend",
+      "operating.cost_per_lead",
+      "operating.eligible_prospects"
+    ],
+    "implementation": "src/investment_model.py:simulate",
+    "evidence_kind": "behavioral_adapter",
+    "scope": "See FORMULAS.md; intermediate derived inputs are retained in monthly traces."
+  },
+  {
+    "id": "F02",
+    "name": "retention_and_capacity",
+    "input_leaf_ids": [
+      "operating.initial_customers",
+      "operating.monthly_churn",
+      "operating.conversion",
+      "operating.capacity"
+    ],
+    "implementation": "src/investment_model.py:simulate",
+    "evidence_kind": "behavioral_adapter",
+    "scope": "See FORMULAS.md; intermediate derived inputs are retained in monthly traces."
+  },
+  {
+    "id": "F03",
+    "name": "company_cash",
+    "input_leaf_ids": [
+      "operating.monthly_price",
+      "operating.variable_cost_per_customer",
+      "operating.fixed_cost",
+      "operating.monthly_capex",
+      "operating.monthly_cash_tax",
+      "operating.monthly_working_capital_increase"
+    ],
+    "implementation": "src/investment_model.py:simulate",
+    "evidence_kind": "accounting_identity_given_timing",
+    "scope": "See FORMULAS.md; intermediate derived inputs are retained in monthly traces."
+  },
+  {
+    "id": "F04",
+    "name": "ownership",
+    "input_leaf_ids": [
+      "terms.initial_pre_money",
+      "terms.initial_company_raise",
+      "terms.initial_investment",
+      "round.pre_money",
+      "round.company_raise",
+      "round.investor_subscription"
+    ],
+    "implementation": "src/investment_model.py:diluted_ownership",
+    "evidence_kind": "scoped_contract_arithmetic",
+    "scope": "See FORMULAS.md; intermediate derived inputs are retained in monthly traces."
+  },
+  {
+    "id": "F05",
+    "name": "terminal_pool",
+    "input_leaf_ids": [
+      "scenario.exit_revenue_multiple",
+      "scenario.failure_asset_value",
+      "scenario.debt_at_exit",
+      "scenario.exit_transaction_cost"
+    ],
+    "implementation": "src/investment_model.py:simulate",
+    "evidence_kind": "valuation_hypothesis_then_accounting",
+    "scope": "See FORMULAS.md; intermediate derived inputs are retained in monthly traces."
+  },
+  {
+    "id": "F06",
+    "name": "waterfall",
+    "input_leaf_ids": [
+      "terms.preference_multiple",
+      "terms.initial_investment"
+    ],
+    "implementation": "src/investment_model.py:waterfall",
+    "evidence_kind": "scoped_contract_arithmetic",
+    "scope": "See FORMULAS.md; intermediate derived inputs are retained in monthly traces."
+  },
+  {
+    "id": "F07",
+    "name": "discounting",
+    "input_leaf_ids": [
+      "discount_rate_annual",
+      "scenario.months"
+    ],
+    "implementation": "src/investment_model.py:npv",
+    "evidence_kind": "mathematical_identity_given_convention",
+    "scope": "See FORMULAS.md; intermediate derived inputs are retained in monthly traces."
+  },
+  {
+    "id": "F08",
+    "name": "risk_summary",
+    "input_leaf_ids": [
+      "scenario.probability",
+      "loss_budget",
+      "tail_mass"
+    ],
+    "implementation": "src/investment_model.py:evaluate",
+    "evidence_kind": "conditional_statistics_not_calibration",
+    "scope": "See FORMULAS.md; intermediate derived inputs are retained in monthly traces."
+  }
+]

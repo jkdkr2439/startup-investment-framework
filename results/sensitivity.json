@@ -1,0 +1,138 @@
+{
+  "baseline": "base_sale",
+  "scope": "One input at a time; conditional response, not causal attribution or a joint distribution.",
+  "rows": [
+    {
+      "field": "conversion",
+      "factor": 0.8,
+      "value": 0.064,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 20833.669384460518,
+      "delta_cash_only_npv": -75324.90898845927
+    },
+    {
+      "field": "conversion",
+      "factor": 1.2,
+      "value": 0.096,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 171483.487361379,
+      "delta_cash_only_npv": 75324.90898845921
+    },
+    {
+      "field": "monthly_churn",
+      "factor": 0.8,
+      "value": 0.024,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 145980.8091190485,
+      "delta_cash_only_npv": 49822.23074612871
+    },
+    {
+      "field": "monthly_churn",
+      "factor": 1.2,
+      "value": 0.036,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 54906.252088013134,
+      "delta_cash_only_npv": -41252.32628490665
+    },
+    {
+      "field": "monthly_price",
+      "factor": 0.8,
+      "value": 80.0,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 8269.469890043285,
+      "delta_cash_only_npv": -87889.1084828765
+    },
+    {
+      "field": "monthly_price",
+      "factor": 1.2,
+      "value": 120.0,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 184047.68685579623,
+      "delta_cash_only_npv": 87889.10848287644
+    },
+    {
+      "field": "cost_per_lead",
+      "factor": 0.8,
+      "value": 16.0,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 190314.71460849405,
+      "delta_cash_only_npv": 94156.13623557426
+    },
+    {
+      "field": "cost_per_lead",
+      "factor": 1.2,
+      "value": 24.0,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 33387.82088253737,
+      "delta_cash_only_npv": -62770.75749038241
+    },
+    {
+      "field": "fixed_cost",
+      "factor": 0.8,
+      "value": 9600.0,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 108687.4321024367,
+      "delta_cash_only_npv": 12528.853729516908
+    },
+    {
+      "field": "fixed_cost",
+      "factor": 1.2,
+      "value": 14400.0,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 83629.72464340288,
+      "delta_cash_only_npv": -12528.853729516908
+    },
+    {
+      "field": "exit_revenue_multiple",
+      "factor": 0.5,
+      "value": 2.0,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": -22344.02981855118,
+      "delta_cash_only_npv": -118502.60819147096
+    },
+    {
+      "field": "exit_revenue_multiple",
+      "factor": 1.5,
+      "value": 6.0,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 214661.1865643907,
+      "delta_cash_only_npv": 118502.6081914709
+    },
+    {
+      "field": "annual_discount_rate",
+      "value": 0.05,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 294864.2806724175,
+      "delta_cash_only_npv": 198705.7022994977
+    },
+    {
+      "field": "annual_discount_rate",
+      "value": 0.15,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": 96158.57837291979,
+      "delta_cash_only_npv": 0.0
+    },
+    {
+      "field": "annual_discount_rate",
+      "value": 0.3,
+      "status": "sold",
+      "end_month": 60,
+      "cash_only_npv": -59707.11543575692,
+      "delta_cash_only_npv": -155865.6938086767
+    }
+  ]
+}

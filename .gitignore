@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+tmp/
+
+# Local planning and machine-specific editor state; research audit evidence stays public.
+/WORK_PLAN.md
+/cases/discovery-loop/2026-12-08/REVIEW_PLAN.md
+.vscode/
+.idea/
+*.pem
+*.key

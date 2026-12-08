@@ -1,0 +1,265 @@
+{
+  "scope": "37 leaves of V0.2; completeness is not an investment-quality score",
+  "historical_funding_is_not_bound_to_a_new_investment_case": true,
+  "variables": [
+    {
+      "variable_id": "terms.initial_investment",
+      "unit": "currency",
+      "value": null,
+      "status": "investor_frame_not_supplied",
+      "evidence_needed": "subscription contract and bank payment"
+    },
+    {
+      "variable_id": "terms.initial_pre_money",
+      "unit": "currency",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "priced round term sheet and cap table"
+    },
+    {
+      "variable_id": "terms.initial_company_raise",
+      "unit": "currency",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "round closing statement"
+    },
+    {
+      "variable_id": "terms.initial_company_cash",
+      "unit": "currency",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "opening bank balance"
+    },
+    {
+      "variable_id": "terms.upfront_investor_fee",
+      "unit": "currency",
+      "value": null,
+      "status": "investor_frame_not_supplied",
+      "evidence_needed": "fee invoice"
+    },
+    {
+      "variable_id": "terms.monthly_investor_admin_cash",
+      "unit": "currency/month",
+      "value": null,
+      "status": "investor_frame_not_supplied",
+      "evidence_needed": "expense schedule"
+    },
+    {
+      "variable_id": "terms.monthly_investor_hours",
+      "unit": "hour/month",
+      "value": null,
+      "status": "investor_frame_not_supplied",
+      "evidence_needed": "time log or declared resource budget"
+    },
+    {
+      "variable_id": "terms.hourly_shadow_value",
+      "unit": "currency/hour",
+      "value": null,
+      "status": "investor_frame_not_supplied",
+      "evidence_needed": "alternative use and valuation basis"
+    },
+    {
+      "variable_id": "terms.preference_multiple",
+      "unit": "dimensionless",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "contract; not applicable to common"
+    },
+    {
+      "variable_id": "operating.initial_customers",
+      "unit": "customer",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "billing ledger"
+    },
+    {
+      "variable_id": "operating.eligible_prospects",
+      "unit": "prospect",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "segment sampling and reachability definition"
+    },
+    {
+      "variable_id": "operating.acquisition_spend",
+      "unit": "currency/month",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "attributed channel cost"
+    },
+    {
+      "variable_id": "operating.cost_per_lead",
+      "unit": "currency/contact",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "channel cost and qualified-contact denominator"
+    },
+    {
+      "variable_id": "operating.conversion",
+      "unit": "customer/contact",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "qualified cohort conversion test"
+    },
+    {
+      "variable_id": "operating.monthly_churn",
+      "unit": "fraction/month",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "customer cohort history"
+    },
+    {
+      "variable_id": "operating.capacity",
+      "unit": "customer",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "capacity and service-quality test"
+    },
+    {
+      "variable_id": "operating.monthly_price",
+      "unit": "currency/customer/month",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "invoice and collection data"
+    },
+    {
+      "variable_id": "operating.variable_cost_per_customer",
+      "unit": "currency/customer/month",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "unit cost ledger"
+    },
+    {
+      "variable_id": "operating.fixed_cost",
+      "unit": "currency/month",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "payroll and operating ledger"
+    },
+    {
+      "variable_id": "operating.monthly_capex",
+      "unit": "currency/month",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "asset purchase schedule"
+    },
+    {
+      "variable_id": "operating.monthly_cash_tax",
+      "unit": "currency/month",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "applicable tax computation or scenario input"
+    },
+    {
+      "variable_id": "operating.monthly_working_capital_increase",
+      "unit": "currency/month",
+      "value": null,
+      "status": "operating_adapter_not_established_and_input_unavailable",
+      "evidence_needed": "receivables/payables/inventory schedule"
+    },
+    {
+      "variable_id": "round.month",
+      "unit": "month",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "closing schedule"
+    },
+    {
+      "variable_id": "round.pre_money",
+      "unit": "currency",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "round terms"
+    },
+    {
+      "variable_id": "round.company_raise",
+      "unit": "currency",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "round terms"
+    },
+    {
+      "variable_id": "round.investor_subscription",
+      "unit": "currency",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "commitment schedule"
+    },
+    {
+      "variable_id": "scenario.months",
+      "unit": "month",
+      "value": null,
+      "status": "investor_frame_not_supplied",
+      "evidence_needed": "explicit investor horizon assumption"
+    },
+    {
+      "variable_id": "scenario.forced_failure_month",
+      "unit": "month",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "scenario hypothesis, not a probability estimate"
+    },
+    {
+      "variable_id": "scenario.exit_revenue_multiple",
+      "unit": "dimensionless",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "matched comparable/offer or explicitly hypothetical multiple"
+    },
+    {
+      "variable_id": "scenario.failure_asset_value",
+      "unit": "currency",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "asset recovery evidence"
+    },
+    {
+      "variable_id": "scenario.debt_at_exit",
+      "unit": "currency",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "conditional debt schedule"
+    },
+    {
+      "variable_id": "scenario.exit_transaction_cost",
+      "unit": "currency",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "fee and closure estimate"
+    },
+    {
+      "variable_id": "scenario.investor_exit_tax",
+      "unit": "currency",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "jurisdiction-specific computation supplied externally"
+    },
+    {
+      "variable_id": "scenario.probability",
+      "unit": "probability",
+      "value": null,
+      "status": "not_established_in_reviewed_sources",
+      "evidence_needed": "explicit empirical estimate or marked subjective assumption"
+    },
+    {
+      "variable_id": "discount_rate_annual",
+      "unit": "fraction/year",
+      "value": null,
+      "status": "investor_frame_not_supplied",
+      "evidence_needed": "opportunity/risk convention rationale"
+    },
+    {
+      "variable_id": "loss_budget",
+      "unit": "currency",
+      "value": null,
+      "status": "investor_frame_not_supplied",
+      "evidence_needed": "investor constraints"
+    },
+    {
+      "variable_id": "tail_mass",
+      "unit": "probability",
+      "value": null,
+      "status": "investor_frame_not_supplied",
+      "evidence_needed": "declared risk reporting convention"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "hurdle_cases": 36,
+  "receipt_irr_checks": 3,
+  "unresolved_values_remain_null": true,
+  "company_valuation_produced": false,
+  "probabilities_invented": false,
+  "inputs_covered": 37
+}

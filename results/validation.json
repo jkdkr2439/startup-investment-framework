@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "tests": 28,
+  "systems": 11,
+  "leaves": 37,
+  "formula_groups": 8,
+  "scenarios": 4,
+  "sensitivity_cases": 15,
+  "engine_sha256": "bc5b3ff542e7e1e1524d455ee543504d212fb06fc74f73670e3ef1d489f2b45a",
+  "input_sha256": "f8befbf428ab2e99a97296f6342318db74f0cecc9fa8b6caeb47d637307cbfc3",
+  "original_source_sha256": "decc1ae822d93986cb165fed7c29d099131cb844a0018d26f91e68fe8f7da9e3",
+  "inference_calls": 0,
+  "empirical_validation": false,
+  "source_and_result_binding": "PASS",
+  "markdown_links": "PASS"
+}

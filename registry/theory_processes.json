@@ -1,0 +1,891 @@
+{
+  "version": "0.3-theory-map",
+  "status": "authored_conceptual_contracts_not_empirical_validation",
+  "source_sha256": "decc1ae822d93986cb165fed7c29d099131cb844a0018d26f91e68fe8f7da9e3",
+  "layer_outputs": {
+    "seed": "incremental outcome vector under a reference task and configuration",
+    "growth": "feasible delivery, survival, recovery and replication under resource constraints",
+    "harvest": "investor-specific receipts, remaining claims and dated exposure"
+  },
+  "groups": [
+    {
+      "id": "seed",
+      "name": "Seed and product composition",
+      "layer": "seed",
+      "original_section": "3; 5.1",
+      "processes": [
+        {
+          "id": "seed.1",
+          "input": "Reference tasks and existing solutions",
+          "transformation": "Choose the comparison frame and invariant functions",
+          "output": "Baseline and component ontology",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "seed.2",
+          "input": "Components, interfaces and ordering",
+          "transformation": "Construct component and arrangement variants",
+          "output": "Versioned candidate configurations",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "seed.3",
+          "input": "Candidate configurations and matched tasks",
+          "transformation": "Compare quality, adoption, cost and time",
+          "output": "Outcome vector and conditional differences",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "accepted_quality",
+          "unit": "task-specific unit",
+          "definition": "A declared task outcome, not a novelty rating"
+        },
+        {
+          "name": "trial_conversion",
+          "unit": "fraction",
+          "definition": "Eligible exposed units that complete a defined trial"
+        },
+        {
+          "name": "retention",
+          "unit": "fraction/cohort/window",
+          "definition": "Original eligible cohort meeting the activity criterion"
+        },
+        {
+          "name": "integration_cost",
+          "unit": "currency/configuration",
+          "definition": "Full cost of connecting and maintaining the variant"
+        }
+      ],
+      "measurement_plan": "P1: compare baseline, component addition and reordered composition under controlled allocation; preserve failures.",
+      "adapter_bindings": [
+        "operating.conversion",
+        "operating.monthly_churn",
+        "operating.variable_cost_per_customer"
+      ],
+      "unimplemented_or_unidentified": "No executable product-composition generator or causal effect estimator; no originality-to-value multiplier."
+    },
+    {
+      "id": "market",
+      "name": "Market and demand development",
+      "layer": "seed and growth",
+      "original_section": "4; 5.2",
+      "processes": [
+        {
+          "id": "market.1",
+          "input": "Population definition and reachable segment",
+          "transformation": "Separate need, awareness, access and budget",
+          "output": "Eligible segment with explicit exclusions",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "market.2",
+          "input": "Information or experience intervention",
+          "transformation": "Test changes in comprehension and trial behavior",
+          "output": "Measured state transitions and intervention cost",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "market.3",
+          "input": "Offer, price and trial experience",
+          "transformation": "Observe purchase or nonpurchase under actual constraints",
+          "output": "Paid adoption and collection timing",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "market.4",
+          "input": "Use history and alternatives",
+          "transformation": "Observe retention, exit and return over a fixed window",
+          "output": "Cohort transitions, not an inevitable funnel",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "eligible_population",
+          "unit": "person or organization",
+          "definition": "Reachable qualified units under the stated segment"
+        },
+        {
+          "name": "state_transition",
+          "unit": "fraction/origin-state/window",
+          "definition": "Destination count divided by eligible origin-state count"
+        },
+        {
+          "name": "education_cost",
+          "unit": "currency/assigned unit",
+          "definition": "Attributed intervention spending; shared CAC costs counted once"
+        },
+        {
+          "name": "conversion_delay",
+          "unit": "day",
+          "definition": "Time from assigned intervention or offer to defined event"
+        }
+      ],
+      "measurement_plan": "P2: randomize at a feasible unit, record baseline state, paid behavior and delayed retention; account for spillovers.",
+      "adapter_bindings": [
+        "operating.eligible_prospects",
+        "operating.conversion",
+        "operating.monthly_churn",
+        "operating.monthly_price"
+      ],
+      "unimplemented_or_unidentified": "Latent-need identification and endogenous education/price response are not implemented."
+    },
+    {
+      "id": "capital",
+      "name": "Capital and contractual mechanism",
+      "layer": "growth and harvest",
+      "original_section": "5.3",
+      "processes": [
+        {
+          "id": "capital.1",
+          "input": "Investor constraints and proposed contribution",
+          "transformation": "Specify dated cash and noncash obligations",
+          "output": "Commitment schedule with limits",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "capital.2",
+          "input": "Contract and fully diluted cap table",
+          "transformation": "Apply issuance and subscription terms",
+          "output": "Ownership and governance rights",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "capital.3",
+          "input": "Milestone evidence and financing conditions",
+          "transformation": "Determine eligibility for the next tranche",
+          "output": "Conditional financing event or no financing",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "capital.4",
+          "input": "Distributable pool and class rights",
+          "transformation": "Apply claim seniority and distribution rules",
+          "output": "Holder-specific receipt and residual claim",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "subscription",
+          "unit": "currency/event",
+          "definition": "Actual primary cash supplied by the focal investor"
+        },
+        {
+          "name": "ownership",
+          "unit": "fraction/fully diluted basis",
+          "definition": "Holder entitlement after the stated issuance"
+        },
+        {
+          "name": "milestone_date",
+          "unit": "date",
+          "definition": "Evidence-conditioned release point, not automatic cash availability"
+        },
+        {
+          "name": "noncash_commitment",
+          "unit": "typed resource unit",
+          "definition": "Hours, assets or guarantees retained separately until priced"
+        }
+      ],
+      "measurement_plan": "Reconcile signed terms, cap table and payment ledger; stress delayed or refused follow-on funding.",
+      "adapter_bindings": [
+        "terms.initial_investment",
+        "terms.initial_pre_money",
+        "round.company_raise",
+        "round.investor_subscription",
+        "terms.preference_multiple"
+      ],
+      "unimplemented_or_unidentified": "Adaptive tranche policy, governance effects, guarantees and multi-class instruments remain open."
+    },
+    {
+      "id": "founder",
+      "name": "Founder execution and correction",
+      "layer": "growth",
+      "original_section": "5.4",
+      "processes": [
+        {
+          "id": "founder.1",
+          "input": "Bounded task, resources and acceptance criterion",
+          "transformation": "Plan and execute with observable decisions",
+          "output": "Accepted output, cost and delay",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "founder.2",
+          "input": "Observed mismatch and available feedback",
+          "transformation": "Revise the process and retest on another task",
+          "output": "Correction trace and transfer evidence",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "founder.3",
+          "input": "Documented process and reduced founder involvement",
+          "transformation": "Transfer a function to another operator",
+          "output": "Continuity or measured dependency",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "accepted_completion",
+          "unit": "fraction/declared tasks",
+          "definition": "Accepted tasks divided by all assigned eligible tasks"
+        },
+        {
+          "name": "correction_latency",
+          "unit": "day/mismatch",
+          "definition": "Time to a verified correction, not a claim of learning"
+        },
+        {
+          "name": "transfer_quality",
+          "unit": "task-specific unit",
+          "definition": "Successor output under documented assistance limits"
+        }
+      ],
+      "measurement_plan": "P3: standardize task constraints, retain attempt logs, use held-out transfer tasks, record assistance and prior familiarity.",
+      "adapter_bindings": [
+        "operating.capacity",
+        "operating.fixed_cost"
+      ],
+      "unimplemented_or_unidentified": "Founder ability is not inferred from a title; skill-to-parameter causal binding is unimplemented."
+    },
+    {
+      "id": "team",
+      "name": "Team coordination and continuity",
+      "layer": "growth",
+      "original_section": "5.5",
+      "processes": [
+        {
+          "id": "team.1",
+          "input": "Roles, tasks and capacity requirements",
+          "transformation": "Recruit, onboard and assign work",
+          "output": "Available role coverage and onboarding cost",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "team.2",
+          "input": "Interdependent tasks and interfaces",
+          "transformation": "Coordinate execution and quality control",
+          "output": "Team-level accepted throughput and rework",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "team.3",
+          "input": "Turnover or key-person absence",
+          "transformation": "Replace roles and transfer retained knowledge",
+          "output": "Restored capability and downtime",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "accepted_throughput",
+          "unit": "accepted unit/period",
+          "definition": "Team output after quality checks"
+        },
+        {
+          "name": "coordination_load",
+          "unit": "hour/period",
+          "definition": "Meeting, handoff and rework time within a declared boundary"
+        },
+        {
+          "name": "replacement_delay",
+          "unit": "day/role",
+          "definition": "Time until replacement independently satisfies acceptance"
+        }
+      ],
+      "measurement_plan": "Compare team configurations at matched task mix; do not sum individual ratings or ignore coordination cost.",
+      "adapter_bindings": [
+        "operating.capacity",
+        "operating.fixed_cost",
+        "operating.variable_cost_per_customer"
+      ],
+      "unimplemented_or_unidentified": "Recruitment dynamics, correlated absence and changing coordination costs are not modeled endogenously."
+    },
+    {
+      "id": "production",
+      "name": "Production and reproducibility",
+      "layer": "growth",
+      "original_section": "5.6",
+      "processes": [
+        {
+          "id": "production.1",
+          "input": "Inputs, labor, technology and quality requirements",
+          "transformation": "Transform resources into deliverables",
+          "output": "Attempted output and resource consumption",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "production.2",
+          "input": "Attempted output and acceptance criteria",
+          "transformation": "Inspect, reject, rework or accept",
+          "output": "Useful deliverable count and failure cost",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "production.3",
+          "input": "Load and equipment/process state",
+          "transformation": "Maintain, replicate or expand capacity",
+          "output": "Quality-preserving capacity and investment need",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "accepted_yield",
+          "unit": "fraction/attempt",
+          "definition": "Accepted units divided by all attempts under the same definition"
+        },
+        {
+          "name": "all_in_unit_cost",
+          "unit": "currency/accepted unit",
+          "definition": "Nonoverlapping resource costs divided by accepted output"
+        },
+        {
+          "name": "capacity",
+          "unit": "accepted unit/period",
+          "definition": "Sustainable throughput at the stated quality and load"
+        },
+        {
+          "name": "maintenance_delay",
+          "unit": "day/event",
+          "definition": "Unavailable production time during repair or upgrade"
+        }
+      ],
+      "measurement_plan": "Retain failed attempts; test load and quality jointly; do not divide by zero accepted units.",
+      "adapter_bindings": [
+        "operating.capacity",
+        "operating.variable_cost_per_customer",
+        "operating.monthly_capex"
+      ],
+      "unimplemented_or_unidentified": "Inventory, yield dynamics and process-specific capacity curves require alternative adapters."
+    },
+    {
+      "id": "distribution",
+      "name": "Distribution and customer access",
+      "layer": "growth",
+      "original_section": "5.7",
+      "processes": [
+        {
+          "id": "distribution.1",
+          "input": "Reachable audience and channel budget",
+          "transformation": "Deliver an offer to deduplicated eligible units",
+          "output": "Qualified exposures and attributable spend",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "distribution.2",
+          "input": "Exposures, trial and fulfillment constraints",
+          "transformation": "Acquire and deliver to a customer",
+          "output": "Paid new customer and delivery cost",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "distribution.3",
+          "input": "Channel concentration and possible disruption",
+          "transformation": "Replace a route or absorb loss of access",
+          "output": "Recovered acquisition capacity and switching burden",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "qualified_contact_cost",
+          "unit": "currency/contact",
+          "definition": "Channel spending per distinct qualified contact"
+        },
+        {
+          "name": "acquisition_cost",
+          "unit": "currency/new paid customer",
+          "definition": "Nonduplicated acquisition spending per acquired customer"
+        },
+        {
+          "name": "channel_dependence",
+          "unit": "fraction/new customers/window",
+          "definition": "Share of acquisition depending on a specified route"
+        }
+      ],
+      "measurement_plan": "Use cohort and channel identifiers; measure incremental acquisition where identifiable; exclude undelivered demand.",
+      "adapter_bindings": [
+        "operating.acquisition_spend",
+        "operating.cost_per_lead",
+        "operating.conversion"
+      ],
+      "unimplemented_or_unidentified": "Channel interaction, attribution, referral and replacement processes are not automatically inferred."
+    },
+    {
+      "id": "capture",
+      "name": "Value creation, collection and cash",
+      "layer": "growth and harvest",
+      "original_section": "5.8",
+      "processes": [
+        {
+          "id": "capture.1",
+          "input": "Delivered outcome and customer alternative",
+          "transformation": "Estimate incremental customer benefit net of adoption burden",
+          "output": "Customer outcome vector",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "capture.2",
+          "input": "Buyer, offer, price and transaction rules",
+          "transformation": "Contract, bill and collect",
+          "output": "Company cash receipts and receivables",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "capture.3",
+          "input": "Receipts, delivery and operating obligations",
+          "transformation": "Reconcile expenses, investment and working capital",
+          "output": "Company liquidity and financing gap",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "capture.4",
+          "input": "Available resources and obligations",
+          "transformation": "Retain, reinvest or distribute under actual terms",
+          "output": "Next-period resources or investor payment",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "customer_benefit",
+          "unit": "task-specific unit",
+          "definition": "Measured change against a named alternative; not revenue"
+        },
+        {
+          "name": "collected_receipts",
+          "unit": "currency/period",
+          "definition": "Cash actually received, distinct from booked revenue"
+        },
+        {
+          "name": "unit_contribution",
+          "unit": "currency/delivered unit",
+          "definition": "Receipt convention minus declared variable cost"
+        },
+        {
+          "name": "available_cash",
+          "unit": "currency/date",
+          "definition": "Unrestricted balance after identified obligations"
+        }
+      ],
+      "measurement_plan": "Reconcile invoices, collection, costs and cash; avoid counting saved labor twice as both cost savings and output value.",
+      "adapter_bindings": [
+        "operating.monthly_price",
+        "operating.variable_cost_per_customer",
+        "operating.fixed_cost",
+        "operating.monthly_working_capital_increase"
+      ],
+      "unimplemented_or_unidentified": "Customer willingness to pay, deferred collection and alternative commercial models require new evidence/adapters."
+    },
+    {
+      "id": "ecosystem",
+      "name": "Competitive and dependency ecosystem",
+      "layer": "seed and growth",
+      "original_section": "5.9",
+      "processes": [
+        {
+          "id": "ecosystem.1",
+          "input": "Current alternatives and customer switching conditions",
+          "transformation": "Compare the offer with real substitutes",
+          "output": "Relative benefit and switching burden",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "ecosystem.2",
+          "input": "Supplier, platform and partner dependencies",
+          "transformation": "Trace disruption and feasible replacement",
+          "output": "Exposure, replacement cost and delay",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "ecosystem.3",
+          "input": "Transferable knowledge, interfaces and rights",
+          "transformation": "Evaluate possible imitation under a stated effort",
+          "output": "Conditional replication cost and differentiation lifetime",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "switching_burden",
+          "unit": "currency and hour/switch",
+          "definition": "Customer resources required to change alternatives"
+        },
+        {
+          "name": "input_dependence",
+          "unit": "fraction/critical input",
+          "definition": "Share reliant on a named supplier or platform"
+        },
+        {
+          "name": "replacement_time",
+          "unit": "day",
+          "definition": "Time to an acceptable alternative under a specific disruption"
+        }
+      ],
+      "measurement_plan": "Trace shared dependencies across risks; use observed offers or scoped replication exercises instead of moat scores.",
+      "adapter_bindings": [
+        "operating.monthly_price",
+        "operating.monthly_churn",
+        "operating.variable_cost_per_customer"
+      ],
+      "unimplemented_or_unidentified": "Competitive dynamics and joint supplier shocks are supplied scenarios, not calibrated response models."
+    },
+    {
+      "id": "environment",
+      "name": "External operating conditions",
+      "layer": "growth",
+      "original_section": "5.10",
+      "processes": [
+        {
+          "id": "environment.1",
+          "input": "Jurisdiction, infrastructure and social setting",
+          "transformation": "Identify constraints on the chosen process",
+          "output": "Applicable permissions, costs and access limits",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "environment.2",
+          "input": "Macroeconomic or technical change",
+          "transformation": "Specify affected mechanisms and event timing",
+          "output": "Conditional input changes or process invalidation",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "environment.3",
+          "input": "Constraint change and adaptation options",
+          "transformation": "Choose a feasible response subject to resources",
+          "output": "Adaptation cost, delay or closure condition",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "compliance_cost",
+          "unit": "currency/period or event",
+          "definition": "Obligations for a specified jurisdiction and activity"
+        },
+        {
+          "name": "infrastructure_availability",
+          "unit": "fraction/time window",
+          "definition": "Service meeting the defined availability criterion"
+        },
+        {
+          "name": "adaptation_delay",
+          "unit": "day/event",
+          "definition": "Time until the altered process meets constraints"
+        }
+      ],
+      "measurement_plan": "Use applicable dated sources and joint stress scenarios; no universal country or industry multiplier.",
+      "adapter_bindings": [
+        "operating.fixed_cost",
+        "operating.monthly_cash_tax",
+        "scenario.forced_failure_month"
+      ],
+      "unimplemented_or_unidentified": "FX, legal interpretation and endogenous macro response are outside the executable adapter."
+    },
+    {
+      "id": "stability",
+      "name": "Stability, recovery and replication",
+      "layer": "growth",
+      "original_section": "5.11",
+      "processes": [
+        {
+          "id": "stability.1",
+          "input": "Resource buffers and recurring obligations",
+          "transformation": "Check continuing ability to operate",
+          "output": "Survival margin and failure trigger",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "stability.2",
+          "input": "Disruption and retained processes",
+          "transformation": "Restore minimum viable operation",
+          "output": "Recovery time and loss during interruption",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "stability.3",
+          "input": "One functioning unit and expansion budget",
+          "transformation": "Replicate roles, interfaces and capacity",
+          "output": "New accepted capacity and ramp delay",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "stability.4",
+          "input": "Higher load and repeated units",
+          "transformation": "Compare marginal cost and quality at scale",
+          "output": "Bottleneck or sustainable expansion boundary",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "runway",
+          "unit": "period",
+          "definition": "Cash/burn only under positive stationary net burn; otherwise use a schedule"
+        },
+        {
+          "name": "recovery_time",
+          "unit": "day/disruption",
+          "definition": "Time to a defined minimum operational capability"
+        },
+        {
+          "name": "replication_cost",
+          "unit": "currency/unit system",
+          "definition": "Cost of recreating accepted capacity with required support"
+        },
+        {
+          "name": "quality_at_load",
+          "unit": "task-specific unit/load",
+          "definition": "Acceptance performance at stated utilization"
+        }
+      ],
+      "measurement_plan": "P4: repeat a unit with a new operator or location; record ramp costs, downtime and service quality under load.",
+      "adapter_bindings": [
+        "terms.initial_company_cash",
+        "operating.capacity",
+        "operating.fixed_cost",
+        "operating.monthly_capex"
+      ],
+      "unimplemented_or_unidentified": "Dynamic scaling, recovery policy and quality degradation curves remain proposed, not implemented."
+    },
+    {
+      "id": "timing",
+      "name": "Timing, latency and obsolescence",
+      "layer": "all layers",
+      "original_section": "5.12",
+      "processes": [
+        {
+          "id": "timing.1",
+          "input": "Dated events and process prerequisites",
+          "transformation": "Compose a feasible event schedule with dependencies",
+          "output": "Delivery, funding and collection dates",
+          "status": "theoretical_contract_not_empirically_validated"
+        },
+        {
+          "id": "timing.2",
+          "input": "Process delays and changing alternatives",
+          "transformation": "Compare benefit arrival with resource exhaustion and obsolescence",
+          "output": "Liquidity gap and time-sensitive opportunity boundary",
+          "status": "theoretical_contract_not_empirically_validated"
+        }
+      ],
+      "measurement_leaves": [
+        {
+          "name": "process_latency",
+          "unit": "day/transition",
+          "definition": "Elapsed time from specified input availability to accepted output"
+        },
+        {
+          "name": "funding_date",
+          "unit": "month/event",
+          "definition": "Date of available proceeds rather than a fundraising intention"
+        },
+        {
+          "name": "liquidity_date",
+          "unit": "month/event",
+          "definition": "Date cash is accessible to the investor, not a paper mark"
+        }
+      ],
+      "measurement_plan": "Attach time to every record; distinguish observed duration from a forecast; test delayed funding before assuming rescue.",
+      "adapter_bindings": [
+        "round.month",
+        "scenario.months",
+        "scenario.forced_failure_month",
+        "discount_rate_annual"
+      ],
+      "unimplemented_or_unidentified": "Critical-path scheduling, adaptive policies and endogenous obsolescence are not implemented."
+    }
+  ],
+  "links": [
+    {
+      "source": "seed",
+      "target": "production",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "seed",
+      "target": "market",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "market",
+      "target": "distribution",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "distribution",
+      "target": "capture",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "production",
+      "target": "capture",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "founder",
+      "target": "team",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "team",
+      "target": "production",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "capital",
+      "target": "production",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "capital",
+      "target": "distribution",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "capture",
+      "target": "stability",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "stability",
+      "target": "production",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "capture",
+      "target": "capital",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "ecosystem",
+      "target": "market",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "ecosystem",
+      "target": "production",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "environment",
+      "target": "production",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "environment",
+      "target": "market",
+      "kind": "conditional_process_dependency",
+      "timing": "same decision window or declared next period",
+      "empirical_status": "hypothesis_requires_target_specific_evidence"
+    },
+    {
+      "source": "timing",
+      "target": "seed",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    },
+    {
+      "source": "timing",
+      "target": "market",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    },
+    {
+      "source": "timing",
+      "target": "capital",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    },
+    {
+      "source": "timing",
+      "target": "founder",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    },
+    {
+      "source": "timing",
+      "target": "team",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    },
+    {
+      "source": "timing",
+      "target": "production",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    },
+    {
+      "source": "timing",
+      "target": "distribution",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    },
+    {
+      "source": "timing",
+      "target": "capture",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    },
+    {
+      "source": "timing",
+      "target": "ecosystem",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    },
+    {
+      "source": "timing",
+      "target": "environment",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    },
+    {
+      "source": "timing",
+      "target": "stability",
+      "kind": "temporal_annotation",
+      "empirical_status": "definition_not_causal_effect"
+    }
+  ],
+  "binding_semantics": "Candidate evidence-to-parameter routes; not automatic mappings or causal estimates.",
+  "stopping_rule": "An operational leaf or explicitly missing measurement with a next action; depth follows purpose.",
+  "exclusions": [
+    "no composite score",
+    "no forecast probability from reputation",
+    "no empirical validation implied by structural coverage"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "pages": 9,
+  "prose_blocks_matched": 59,
+  "hurdle_configurations": 36,
+  "receipt_irr_checks": 3,
+  "monotonicity_comparisons": 108,
+  "tables_reconciled": 2,
+  "figure_files": 3,
+  "reference_links": 7,
+  "embedded_ttf_fonts": [
+    "AAAAAA+CharterRegular",
+    "AAAAAA+CharterBold",
+    "AAAAAA+CharterItalic"
+  ],
+  "text_bounds_violations": [],
+  "unresolved_values_remain_null": true,
+  "probabilities_invented": false,
+  "publication_path_and_obvious_secret_scan": "PASS",
+  "pdf_sha256": "96afacb9a06c95b21a22e4f32cd218fcc381a1a70b8d3920590b1b63e8259e74",
+  "manuscript_sha256": "5cdc9c3af2bdc035318244e3908a8634c59965b830de91ec7520d4ccc3c98eca",
+  "visual_review": "See LAYOUT_REVIEW.md for final rendered-page review",
+  "scope": "Arithmetic and artifact consistency, not empirical investment validation"
+}
